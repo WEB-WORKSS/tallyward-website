@@ -1,0 +1,41 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Renders src/assets/img/og-image.png (1200x630) with a headless browser. See README. -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Public+Sans:wght@500;700&family=JetBrains+Mono:wght@600;700&display=swap">
+<style>
+  html,body{margin:0;width:1200px;height:630px;overflow:hidden}
+  body{background:#f2f5f0;font-family:"Public Sans",sans-serif;color:#0f1f1c;position:relative}
+  .slab{position:absolute;right:-40px;top:40px;width:600px;height:620px;border-radius:28px 0 0 140px;background:#0a2e2a;background-image:linear-gradient(90deg,transparent 47px,rgba(245,196,81,.28) 47px 48px,transparent 48px),repeating-linear-gradient(180deg,transparent 0 31px,rgba(255,255,255,.07) 31px 32px)}
+  .wrap{position:absolute;left:72px;top:64px;width:560px}
+  .brand{display:flex;align-items:center;gap:14px;font:800 40px/1 "Bricolage Grotesque",sans-serif;letter-spacing:-.04em}
+  .brand b{color:#127166;font-weight:800}
+  h1{font:800 70px/1.02 "Bricolage Grotesque",sans-serif;letter-spacing:-.04em;margin:58px 0 26px}
+  h1 em{font-style:normal;color:#0e5a52;background:linear-gradient(transparent 64%,#fcefcf 64%,#fcefcf 92%,transparent 92%)}
+  p{font-size:25px;line-height:1.4;color:#2d3f3a;margin:0}
+  .pill{position:absolute;left:72px;bottom:56px;background:#fff;border:1px solid #d6ded2;border-radius:999px;padding:12px 22px;font-weight:700;font-size:20px}
+  .card{position:absolute;right:66px;top:130px;width:420px;background:#fff;border-radius:16px;padding:24px;box-shadow:0 30px 60px -24px rgba(0,0,0,.5)}
+  .t{display:flex;justify-content:space-between;font-size:15px;color:#5a6b66;margin-bottom:14px}
+  .tag{background:#0a2e2a;color:#f5c451;border-radius:999px;padding:4px 10px;font:700 12px "JetBrains Mono",monospace;letter-spacing:.06em}
+  .row{display:grid;grid-template-columns:110px 1fr 110px;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid #d6ded2;font-size:17px;font-weight:700}
+  .bar{display:flex;height:11px;border-radius:3px;overflow:hidden;background:#e4eae1}
+  .bar i{display:block;height:100%}
+  .n{font:700 17px "JetBrains Mono",monospace;text-align:right}
+  .tot{display:flex;justify-content:space-between;padding-top:12px;font-weight:800;font-size:18px;border-top:2px solid #0f1f1c;margin-top:-1px}
+</style></head>
+<body>
+  <div class="slab"></div>
+  <div class="wrap">
+    <div class="brand"><svg width="46" height="46" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#0a2e2a"/><path d="M9.5 8.5v15M13.8 8.5v15M18.1 8.5v15M22.4 8.5v15" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M6.5 20.5 25.5 11.5" stroke="#e3a01a" stroke-width="3.2" stroke-linecap="round"/></svg><span>Tally<b>ward</b></span></div>
+    <h1>Know what every HMO <em>owes your hospital.</em></h1>
+    <p>HMO payment reconciliation and recovery for private hospitals in Nigeria.</p>
+  </div>
+  <div class="pill">In development · pilots open</div>
+  <div class="card">
+    <div class="t"><span>What each HMO owes</span><span class="tag">DEMO DATA</span></div>
+    <div class="row"><span>Bluepalm</span><span class="bar"><i style="width:3%;background:#8fc7bb"></i><i style="width:2%;background:#e3a01a"></i><i style="width:95%;background:#b42318"></i></span><span class="n">₦389,500</span></div>
+    <div class="row"><span>Amberline</span><span class="bar"><i style="width:50%;background:#e3a01a"></i><i style="width:50%;background:#b42318"></i></span><span class="n">₦50,000</span></div>
+    <div class="row"><span>Kestrel</span><span class="bar"><i style="width:37%;background:#3f9c8d"></i><i style="width:10%;background:#e3a01a"></i><i style="width:53%;background:#b42318"></i></span><span class="n">₦28,500</span></div>
+    <div class="row"><span>Northgate</span><span class="bar"><i style="width:100%;background:#8fc7bb"></i></span><span class="n">₦16,000</span></div>
+    <div class="tot"><span>Total</span><span class="n">₦484,000</span></div>
+  </div>
+</body></html>
