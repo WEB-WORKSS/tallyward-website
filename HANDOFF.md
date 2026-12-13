@@ -10,7 +10,7 @@ Change these in `src/config.json`, then run `node build.mjs`.
 |---|---|---|
 | **Domain** | `tallyward.site` | The concept says this domain *appeared available* at US$1.98 on 13 Dec 2026. It has **not been bought**. Buy it, or give me the domain you will use. It should match the email on your AWS application. |
 | **Business email** | `hello@tallyward.site` | A working value only. It must be a real mailbox on that domain. |
-| **Founders** | none | The concept names an author (Abdulrazaq) but no founder, so the site names no one. Send names and titles and they will appear on the home page, About (`#team`), the footer and the structured data. LinkedIn URLs and photos are optional. |
+| **Founder** | Ayantunji Michael, Founder & CEO | Shown on the home page, About (`#team`), the footer and structured data. Add a LinkedIn URL and photo in `founders` if you have them; the card shows initials until then. |
 | **Company LinkedIn** | none | The concept could not verify `linkedin.com/company/tallyward`; the suggested alternative is `tallyward-health`. Add the URL once the page exists. |
 | **Legal entity and country** | none | These are shown once provided. Until a country is set, the Terms have no governing-law clause. |
 
