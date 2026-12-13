@@ -205,7 +205,7 @@ export function choiceVisual() {
   const p = R.pays.find((x) => x.id === 'P4');
   return mock('Needs a person · two possible matches', `Sample transfer of ${naira(p.amount)} with no remittance advice: two different sets of open claims add up to the same amount, so a person chooses.`,
     `<div class="doc-row" style="justify-content:space-between"><div><span class="small muted">Bank credit · ${fmtDate(p.date)} · no remittance advice</span><b class="mono" style="font-size:12px">${esc(p.narration)}</b></div><b class="num">${naira(p.amount)}</b></div>
-    <ul class="checklist" style="margin-top:12px">${p.options.map((o, i) => `<li><span><b>Option ${i + 1}: ${o.join(' + ')}</b>${o.map((id) => `${id} ${naira(R.byId[id].expected)}`).join(' · ')}</span></li>`).join('')}</ul>
+    <ul class="checklist q" style="margin-top:12px">${p.options.map((o, i) => `<li><span><b>Option ${i + 1}: ${o.join(' + ')}</b>${o.map((id) => `${id} ${naira(R.byId[id].expected)}`).join(' · ')}</span></li>`).join('')}</ul>
     <p class="small muted" style="margin:10px 0 0">Both add up to ${naira(p.amount)}. Tallyward asks; it doesn't guess.</p>`);
 }
 

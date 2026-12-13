@@ -459,3 +459,5 @@ td.num, th.num { text-align: right; }
 .checklist b { display: block; }
 .mock .mono, .doc-row b { overflow-wrap: anywhere; }
 .doc-row > div, .doc-row > span { min-width: 0; }
+.checklist.q li::before { content: "?"; color: var(--warn); }
+.mock p > svg, .small > svg { display: inline-block; vertical-align: -3px; width: 1em; height: 1em; }
